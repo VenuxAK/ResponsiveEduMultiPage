@@ -1,0 +1,63 @@
+@import "./reset.css";
+
+:root {
+    --primary-color: #6c63ff;
+    --secondary-color: #9fa6b2;
+    --success-color: #00bf8e;
+    --danger-color: #f75842;
+    --warning-color: #f7c94b;
+    --white-color: #fff;
+    --black-color: #000;
+    --light-color: rgba(255, 255, 255, 0.7);
+    --dark-color: #332D2D;
+    --bg-dark: #1f2641;
+    --bg-dark-variant: #2e3267;
+    --bg-dark-purple: #424890;
+
+    --container-lg: 74%;
+    --container-md: 90%;
+    --container-sm: 94%;
+
+    --transition: 400ms ease;
+}
+
+body {
+    font-family: 'Asul', sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
